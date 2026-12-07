@@ -4,7 +4,7 @@
  
 <div align="center">
   <strong>Biomedical + Software Engineering @ University of Waterloo</strong><br>
-  <strong>12x Hackathon Winner</strong>
+  <strong>14x Hackathon Winner</strong>
 </div>
 <br>
 
