@@ -1,15 +1,11 @@
-<h1 align="center">Marc Da Silva</h1>
+<p align="right">Marc Da Silva</p>
 
-![gif](/croppedgifwide.gif)
- 
-<div align="center">
-  <strong>Biomedical + Software Engineering @ University of Waterloo</strong><br>
-  <strong>14x Hackathon Winner</strong>
-</div>
-<br>
+![ASCII portrait of Marc Da Silva](/croppedgifwide.gif)
 
-
-
+<p align="right">
+  <em>Biomedical + Software Engineering @ University of Waterloo</em><br>
+  <em>14x Hackathon Winner</em>
+</p>
 
 <!--
 **MarcDasilva/MarcDaSilva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
