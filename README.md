@@ -1,4 +1,6 @@
-<em align="right">Marc Da Silva</em>
+<p align="right"> 
+  <em>Marc Da Silva</em>
+  </p>
 
 ![ASCII portrait of Marc Da Silva](/croppedgifwide.gif)
 
